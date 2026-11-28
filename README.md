@@ -1,7 +1,7 @@
 # CloudLedger — End-to-End DevOps Automation Platform (ENSP461 Capstone)
 
-**Prepared for:** Aditya Mishra (`2301730258`)
-**Repository (proposed):** https://github.com/2301730258Aditya/DevOps-Capstone
+**Prepared for:** Balvinder singh (`2301730230`)
+**Repository (proposed):** https://github.com/bs5267094-hue/DevOps-Capstone
 **Domain Application:** CloudLedger — FinTech Payment & Transaction Ledger Microservice  
 
 ## 1. Platform Architecture
